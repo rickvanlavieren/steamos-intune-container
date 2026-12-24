@@ -23,3 +23,8 @@ This repository is public. Do not post passwords, access tokens, account details
 ## License
 
 MIT. Microsoft software has its own license terms and is not included in this repository.
+## Browser for organizational access
+
+For this experimental setup, use **Microsoft Edge from the same Distrobox container as Intune** when accessing organization-protected resources, including the Azure portal. The separate SteamOS/Flatpak Edge has its own profile and may not see the container identity broker or device registration. Sign in with your work or school account in the container browser.
+
+This worked in one setup; it does not guarantee single sign-on, device compliance, or access for other users. Your organization may require additional authentication or a supported device.
